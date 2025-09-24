@@ -8,7 +8,7 @@ public class TestApplication {
 
 
 "suman majee"
-
+char ch = 'x';
 
 	public static void main(String[] args) {
 		SpringApplication.run(TestApplication.class, args);
